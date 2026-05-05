@@ -1,0 +1,10 @@
+cd "f:\backup\ddos - pytorch\autoencoder-mlp-nids\web_interface\frontend"
+npm run dev
+
+
+cd /d "f:\backup\ddos - pytorch\autoencoder-mlp-nids"
+python web_interface/app.py
+
+
+python web_attack.py 10.184.218.179
+python web_attack.py [IP_ADDRESS]

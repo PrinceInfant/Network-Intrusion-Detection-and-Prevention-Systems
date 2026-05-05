@@ -1,0 +1,38 @@
+{
+    "name": "autoencoder_mlp",
+    "model": {
+        "type": "AutoencoderMLP",
+        "args": {
+            "num_classes": 7,
+            "hidden_dim": 64
+        },
+        "autoencoder_args": {
+            "input_dim": 50,
+            "encoding_dim": 32
+        }
+    },
+    "data_loader": {
+        "type": "CICIDS2017DataLoader",
+        "args": {
+            "batch_size": 128,
+            "balanced": false
+        }
+    },
+    "optimizer": {
+        "type": "Adam",
+        "args": {
+            "lr": 0.001,
+            "weight_decay": 0
+        }
+    },
+    "loss": {
+        "type": "CrossEntropyLoss",
+        "args": {
+            "reduction": "mean"
+        }
+    },
+    "trainer": {
+        "num_epochs": 30,
+        "pretrain_epochs": 10
+    }
+}

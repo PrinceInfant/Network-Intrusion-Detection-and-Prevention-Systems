@@ -1,0 +1,33 @@
+# Data & Models
+data/
+checkpoints/
+*.pkl
+*.csv
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node.js (Web Frontend)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm
+.eslintcache
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.bak
+.ipynb_checkpoints/
+logs/
+*.log
